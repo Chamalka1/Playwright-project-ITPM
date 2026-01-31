@@ -1,0 +1,22 @@
+{
+  "name": "it23228894",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:positive": "playwright test tests/positive-tests.spec.js",
+    "test:negative": "playwright test tests/negative-tests.spec.js",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@playwright/test": "^1.58.1",
+    "xlsx": "^0.18.5"
+  }
+}
